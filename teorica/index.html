@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Teórica de Primeira — kit de estudo para a prova do Detran</title>
+<meta name="description" content="Resumo das matérias, placas, 36 pegadinhas e 2 simulados (60 questões) com gabarito comentado para a prova teórica do Detran. PDF, regras de 2026.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&display=swap">
+<style>
+:root{--fundo:#eef0ec;--papel:#fff;--asfalto:#1d2226;--suave:#566069;--placa:#f5c400;--linha:#d5d9d3;--ok:#1f8a4c;--erro:#c8321f;
+--display:"Barlow Condensed","Arial Narrow",Arial,sans-serif;--texto:"Barlow",Arial,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fundo);color:var(--asfalto);font-family:var(--texto);font-size:17px;line-height:1.55}
+img{max-width:100%;height:auto;display:block}
+.wrap{max-width:980px;margin:0 auto;padding-inline:max(16px,env(safe-area-inset-left,0px))}
+h1,h2,h3{font-family:var(--display);line-height:1.05;margin:0;text-wrap:balance}
+h2{font-size:clamp(30px,6vw,42px);text-transform:uppercase}
+p{margin:0}
+section{padding-block:44px}
+.aviso{background:var(--placa);font-size:13px;font-weight:600;text-align:center;padding-block:7px}
+.hero{background:var(--asfalto);color:#f3f4f1;padding-block:20px 34px}
+.eyebrow{font-family:var(--display);font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:14px;color:var(--placa)}
+.hero h1{font-size:clamp(34px,8.5vw,64px);font-weight:800;text-transform:uppercase;margin-top:6px}
+.hero h1 em{font-style:normal;color:var(--placa)}
+.hero .sub{margin-top:10px;font-size:18px;color:#cfd4d0;max-width:640px}
+.cartao{background:var(--papel);color:var(--asfalto);border-radius:14px;padding:16px;box-shadow:0 10px 30px rgba(0,0,0,.22);max-width:460px;margin:22px auto 0;border:3px solid var(--placa)}
+.linha{display:grid;grid-template-columns:92px 1fr;gap:14px;align-items:center}
+.nome{font-weight:700;font-size:15px;line-height:1.3}
+.preco{font-family:var(--display);font-weight:800;font-size:48px;line-height:1;margin-top:6px;color:var(--ok)}
+.preco small{display:block;font-size:15px;color:var(--suave);font-family:var(--texto);font-weight:500;margin-top:2px}
+.cta{display:flex;justify-content:center;align-items:center;text-align:center;width:100%;min-height:56px;margin-top:14px;padding:12px;border-radius:12px;background:var(--placa);color:var(--asfalto);font-family:var(--display);font-weight:800;font-size:22px;text-transform:uppercase;text-decoration:none;box-shadow:0 4px 0 #b58f00}
+.cta:active{transform:translateY(2px);box-shadow:0 2px 0 #b58f00}
+.micro{font-size:13px;color:var(--suave);margin-top:8px;text-align:center}
+.conta{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:20px}
+.conta div{background:var(--papel);border-radius:12px;padding:14px;text-align:center}
+.conta b{display:block;font-family:var(--display);font-size:40px;line-height:1}
+.conta div:nth-child(3) b{color:var(--ok)}
+.carrossel{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 2px 14px;margin-top:20px;-webkit-overflow-scrolling:touch}
+.folha{flex:0 0 80%;max-width:340px;scroll-snap-align:start;background:var(--papel);border-radius:12px;overflow:hidden;box-shadow:0 4px 14px rgba(0,0,0,.12);margin:0}
+.folha img{border-bottom:1px solid var(--linha)}
+.folha figcaption{padding:12px 14px 14px;font-size:15px}
+.folha figcaption b{display:block;font-family:var(--display);font-size:21px;line-height:1.1;margin-bottom:4px}
+.dica{font-size:13px;color:var(--suave)}
+.lista{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:10px}
+.lista li{background:var(--papel);border-radius:10px;padding:12px 14px 12px 46px;position:relative}
+.lista li::before{content:"✓";position:absolute;left:14px;top:12px;width:22px;height:22px;border-radius:50%;background:var(--ok);color:#fff;font-weight:700;font-size:14px;display:flex;align-items:center;justify-content:center}
+.lista.nao li::before{content:"✕";background:var(--erro)}
+.garantia{display:flex;gap:14px;align-items:flex-start;background:var(--papel);border-radius:12px;padding:16px;margin:18px auto 0;max-width:460px}
+.selo{flex:0 0 64px;height:64px;border-radius:50%;background:var(--ok);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:var(--display);font-weight:800;line-height:1}
+.selo b{font-size:28px}.selo span{font-size:12px}
+details{background:var(--papel);border-radius:10px;padding:12px 14px;margin-top:10px}
+summary{font-weight:700;cursor:pointer}
+details p{margin-top:8px}
+footer{background:var(--asfalto);color:#aab2ad;font-size:13px;padding-block:24px}
+</style>
+<script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','3213305435546903');fbq('track','PageView');fbq('track','ViewContent',{content_name:'Teórica de Primeira',value:14.90,currency:'BRL'});</script>
+</head>
+<body>
+<div class="aviso"><div class="wrap">Material independente e educativo. Não tem ligação com o governo, a Senatran ou qualquer Detran.</div></div>
+
+<header class="hero">
+  <div class="wrap">
+    <span class="eyebrow">Prova teórica do Detran • regras de 2026</span>
+    <h1>Passe na prova teórica <em>sem decorar 1.500 questões</em></h1>
+    <p class="sub">O resumo do que mais cai, as 36 pegadinhas que derrubam candidatos e 2 simulados com gabarito comentado. Tudo num PDF que você estuda em 14 dias.</p>
+    <div class="cartao">
+      <div class="linha">
+        <img src="img/capa.webp" width="620" height="877" alt="Capa do kit Teórica de Primeira">
+        <div>
+          <p class="nome">Teórica de Primeira • kit em PDF</p>
+          <p class="preco" data-preco>R$ 14,90<small>pagamento único</small></p>
+        </div>
+      </div>
+      <a class="cta" href="#oferta" data-checkout>Quero o kit</a>
+      <p class="micro">PDF no seu e-mail logo após o pagamento • Pix ou cartão • 7 dias de garantia</p>
+    </div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <h2>A conta que tira o medo</h2>
+    <p style="margin-top:10px">Desde a Resolução Contran 1.020/2025, a prova sorteia 30 questões de um banco nacional, e a aprovação passou a ser com 20 acertos.</p>
+    <div class="conta">
+      <div><b>30</b>questões</div>
+      <div><b>20</b>para passar</div>
+      <div><b>10</b>você pode errar</div>
+    </div>
+    <p style="margin-top:14px">Ninguém precisa saber tudo. Precisa dominar o que mais cai e não cair nas pegadinhas. É exatamente isso que o kit organiza.</p>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <h2>Veja o kit por dentro</h2>
+    <p style="margin-top:10px">Páginas reais do PDF que você recebe.</p>
+    <div class="carrossel" aria-label="Páginas do kit"><figure class="folha"><img src="img/folha-02.webp" width="760" height="1075" loading="lazy" alt="Página Como é a prova hoje"><figcaption><b>Como é a prova hoje.</b>Formato, tempo, tentativas e o direito ao tempo dobrado para quem tem TDAH, dislexia ou TEA.</figcaption></figure><figure class="folha"><img src="img/folha-03.webp" width="760" height="1075" loading="lazy" alt="Página Plano de 14 dias"><figcaption><b>Plano de 14 dias.</b>De 30 a 40 minutos por dia, com o sinal de que você está pronto.</figcaption></figure><figure class="folha"><img src="img/folha-04.webp" width="760" height="1075" loading="lazy" alt="Página Legislação"><figcaption><b>Resumo das matérias.</b>Cartões curtos com exemplo, das 6 matérias da prova.</figcaption></figure><figure class="folha"><img src="img/folha-11.webp" width="760" height="1075" loading="lazy" alt="Página As placas que mais caem"><figcaption><b>As placas desenhadas.</b>Forma, cor e o que cada uma manda fazer.</figcaption></figure><figure class="folha"><img src="img/folha-12.webp" width="760" height="1075" loading="lazy" alt="Página As pegadinhas"><figcaption><b>As 36 pegadinhas.</b>As alternativas que mais derrubam, explicadas em uma linha.</figcaption></figure><figure class="folha"><img src="img/folha-15.webp" width="760" height="1075" loading="lazy" alt="Página Simulado 1"><figcaption><b>2 simulados, 60 questões.</b>No formato da prova, para fazer com relógio.</figcaption></figure><figure class="folha"><img src="img/folha-18.webp" width="760" height="1075" loading="lazy" alt="Página Gabarito comentado"><figcaption><b>Gabarito comentado.</b>Cada resposta com o porquê.</figcaption></figure><figure class="folha"><img src="img/folha-23.webp" width="760" height="1075" loading="lazy" alt="Página Folha de revisão"><figcaption><b>Folha de revisão.</b>Uma página para reler na véspera.</figcaption></figure></div>
+    <p class="dica">Arraste para o lado para ver todas →</p>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <h2>O que você recebe</h2>
+    <ul class="lista">
+      <li><b>Resumo das 6 matérias</b> em cartões curtos, com exemplo.</li>
+      <li><b>Placas e sinalização</b> explicadas pela forma e pela cor.</li>
+      <li><b>36 pegadinhas</b> que mais derrubam candidatos.</li>
+      <li><b>2 simulados, 60 questões</b>, com gabarito comentado.</li><li><b>Folha das placas desenhadas</b> e folha de revisão para a véspera.</li>
+    </ul>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <h2>É para você que…</h2>
+    <ul class="lista">
+      <li>vai fazer a prova teórica e não sabe por onde começar;</li>
+      <li>já reprovou uma vez e quer saber onde errou;</li>
+      <li>se perde no meio de tantas questões nos aplicativos.</li>
+    </ul>
+    <h3 style="font-size:24px;margin-top:22px">Não é para você se…</h3>
+    <ul class="lista nao">
+      <li>procura aprovação garantida (isso não existe);</li>
+      <li>quer um curso em vídeo: o kit é um PDF para ler e treinar.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="oferta" style="padding-top:0">
+  <div class="wrap">
+    <h2 style="text-align:center">Tudo isso por R$ 14,90</h2>
+    <ul class="lista"><li>Como a prova funciona hoje e quantas você pode errar</li><li>Plano de estudo de 14 dias</li><li>Resumo das 6 matérias em cartões</li><li>Placas e sinalização, com as placas desenhadas</li><li>36 pegadinhas que derrubam candidatos</li><li>2 simulados (60 questões) com gabarito comentado</li><li>Folha de revisão para a véspera</li></ul>
+    <p style="text-align:center;margin-top:14px;font-weight:600">Pagamento único. Chega no seu e-mail em minutos.</p>
+    <div class="cartao">
+      <div class="linha">
+        <img src="img/capa.webp" width="620" height="877" alt="Capa do kit Teórica de Primeira" loading="lazy">
+        <div>
+          <p class="nome">Teórica de Primeira • kit em PDF</p>
+          <p class="preco" data-preco>R$ 14,90<small>pagamento único</small></p>
+        </div>
+      </div>
+      <a class="cta" href="#oferta" data-checkout>Quero o kit</a>
+      <p class="micro">PDF no seu e-mail logo após o pagamento • Pix ou cartão</p>
+    </div>
+    <div class="garantia">
+      <div class="selo"><b>7</b><span>DIAS</span></div>
+      <p><b>7 dias de garantia.</b> Não gostou? Peça o reembolso em até 7 dias, sem precisar explicar o motivo.</p>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <h2>Perguntas frequentes</h2>
+    <details><summary>É oficial do Detran?</summary><p>Não. É um material independente e educativo, baseado no Código de Trânsito e na Resolução Contran 1.020/2025. O curso teórico oficial é gratuito no app CNH do Brasil.</p></details>
+    <details><summary>Serve para o meu estado?</summary><p>Sim. A prova usa o Banco Nacional de Questões, o mesmo em todo o Brasil.</p></details>
+    <details><summary>Como eu recebo?</summary><p>No e-mail da compra, logo depois do pagamento aprovado. Dá para ler no celular ou imprimir.</p></details>
+    <details><summary>Serve para moto?</summary><p>Sim. A prova teórica é a mesma para carro e moto.</p></details>
+    <details><summary>Garante que eu passo?</summary><p>Nenhum material sério garante. O kit organiza o que mais cai e mostra as pegadinhas, para você chegar preparado.</p></details>
+    <a class="cta" href="#oferta" data-checkout style="max-width:460px;margin:22px auto 0">Quero o kit</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p><b>Material independente e educativo. Não é publicação oficial do governo, do Detran nem da Senatran.</b></p>
+    <p style="margin-top:8px">Teórica de Primeira • vendido por Humberto Pereira. Regras podem mudar: confirme sempre no Detran do seu estado.</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var CHECKOUT = "https://pay.kirvano.com/399698b5-0067-4f71-bf92-edd46a8065ca";
+  try {
+    var q=new URLSearchParams(location.search), out=new URLSearchParams();
+    ["utm_source","utm_medium","utm_campaign","utm_content","utm_term","src","fbclid"].forEach(function(k){if(q.get(k))out.set(k,q.get(k))});
+    if (String(out) && CHECKOUT.indexOf("http")===0) CHECKOUT += (CHECKOUT.indexOf("?")<0?"?":"&") + String(out);
+  } catch(e) {}
+  if (CHECKOUT.indexOf("http")===0) document.querySelectorAll("[data-checkout]").forEach(function(a){a.href=CHECKOUT;a.target="_blank";a.rel="noopener"});
+})();
+</script>
+</body>
+</html>
